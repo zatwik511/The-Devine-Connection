@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/The-Devine-Connection/static/css/main.f4fd328a.css",
+    "main.js": "/The-Devine-Connection/static/js/main.297df765.js",
+    "static/js/453.de29f0a3.chunk.js": "/The-Devine-Connection/static/js/453.de29f0a3.chunk.js",
+    "index.html": "/The-Devine-Connection/index.html",
+    "main.f4fd328a.css.map": "/The-Devine-Connection/static/css/main.f4fd328a.css.map",
+    "main.297df765.js.map": "/The-Devine-Connection/static/js/main.297df765.js.map",
+    "453.de29f0a3.chunk.js.map": "/The-Devine-Connection/static/js/453.de29f0a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f4fd328a.css",
+    "static/js/main.297df765.js"
+  ]
+}
