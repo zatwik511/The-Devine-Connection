@@ -1,0 +1,123 @@
+.faq-hero {
+  position: relative;
+  padding: 160px 0 80px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.faq-hero__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(128, 0, 32, 0.2) 0%, transparent 70%);
+}
+
+.faq-hero__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.faq-hero__title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--gold);
+}
+
+.faq-hero__subtitle {
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  max-width: 500px;
+}
+
+.faq-list { background: var(--bg-section); }
+
+.faq-list__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-category__title {
+  font-size: 1rem;
+  color: var(--gold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.faq-item--open {
+  border-color: rgba(128, 0, 32, 0.4);
+}
+
+.faq-item__question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-family: 'Cinzel', serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-align: left;
+  transition: var(--transition);
+}
+
+.faq-item__question:hover { color: var(--gold); }
+.faq-item--open .faq-item__question { color: var(--gold); }
+
+.faq-item__toggle {
+  font-size: 1.5rem;
+  color: var(--gold);
+  flex-shrink: 0;
+  line-height: 1;
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+}
+
+.faq-item__answer {
+  padding: 0 24px 20px;
+  border-top: 1px solid var(--border);
+}
+
+.faq-item__answer p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.75;
+  padding-top: 16px;
+}
+
+.faq-contact {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+
+.faq-contact__inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

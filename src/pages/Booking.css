@@ -1,0 +1,212 @@
+.booking-hero {
+  position: relative;
+  padding: 160px 0 80px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.booking-hero__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(128, 0, 32, 0.2) 0%, transparent 70%);
+}
+
+.booking-hero__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.booking-hero__title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--gold);
+}
+
+.booking-hero__subtitle {
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  max-width: 500px;
+}
+
+.booking-steps { background: var(--bg-section); }
+
+.booking-steps__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.booking-step {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.booking-step__number {
+  font-family: 'Cinzel', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--maroon-light);
+  opacity: 0.6;
+  line-height: 1;
+}
+
+.booking-step__title {
+  font-size: 1rem;
+  color: var(--gold);
+}
+
+.booking-step__desc {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.booking-services { background: var(--bg); }
+
+.booking-services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.booking-service-card {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-service-card__name {
+  font-family: 'Cinzel', serif;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.booking-service-card__meta {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-family: 'Lato', sans-serif;
+}
+
+.booking-service-card__price {
+  font-family: 'Cinzel', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-top: auto;
+}
+
+.booking-services__note {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.booking-options { background: var(--bg-section); }
+
+.booking-options__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.booking-option {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.booking-option__icon {
+  font-size: 2rem;
+}
+
+.booking-option__title {
+  font-size: 1.1rem;
+  color: var(--gold);
+}
+
+.booking-option__desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.booking-option__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.booking-option__features li {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.03em;
+}
+
+.calendly-placeholder,
+.razorpay-placeholder {
+  background: var(--bg);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  padding: 28px;
+  text-align: center;
+  color: var(--text-muted);
+  font-family: 'Lato', sans-serif;
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.booking-option__wa {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-note {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  padding: 40px 0;
+}
+
+.booking-note__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.booking-note__text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+.booking-note__text strong {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .booking-steps__grid { grid-template-columns: repeat(2, 1fr); }
+  .booking-options__grid { grid-template-columns: 1fr; }
+  .booking-services__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .booking-services__grid { grid-template-columns: 1fr; }
+  .booking-steps__grid { grid-template-columns: 1fr; }
+  .booking-note__inner { flex-direction: column; align-items: flex-start; }
+}
